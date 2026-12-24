@@ -1,0 +1,8 @@
+gitignore_content = """# Python
+pycache/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
