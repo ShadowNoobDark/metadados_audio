@@ -18,3 +18,43 @@ audio-metadata-inspector/
 ├── README.md
 ├── requirements.txt
 └── audio_metadata.py
+
+```` 
+INSTALAÇÃO
+
+python -m venv .venv
+# Windows (PowerShell):
+.venv\\Scripts\\Activate.ps1
+# Linux/macOS:
+source .venv/bin/activate
+
+pip install -r requirements.txt
+_________________________________________________________________________________
+
+COMANDOS A SEREM USADOS 
+
+python audio_metadata.py faixa1.mp3
+python audio_metadata.py faixa1.mp3 faixa2.flac faixa3.ogg
+_________________________________________________________________________________
+
+No Linux/macOS, também é possível tornar o script executável:
+
+chmod +x audio_metadata.py
+./audio_metadata.py faixa1.mp3
+___________________________________________________________________________________
+
+Limitações conhecidas
+Como usa easy=False, os nomes das tags variam conforme o contêiner/codec (por exemplo, ID3 em MP3, Vorbis Comments em FLAC/OGG).
+
+Alguns formatos sem bitrate exposto em audio.info exibem N/A.
+__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+Arquivos de mídia locais / testes
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.m4a
+
+
+
